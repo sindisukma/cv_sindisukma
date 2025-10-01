@@ -1,0 +1,88 @@
+.about {
+  padding: 100px 20px;
+  background: #fff5f8; /* nuansa pink soft */
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Foto */
+.imageWrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.image {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(247, 85, 144, 0.2);
+  border: 5px solid #fff;
+}
+
+/* Teks */
+.text {
+  flex: 2;
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.text h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #f75590;
+  border-left: 5px solid #f75590;
+  padding-left: 12px;
+}
+
+.text p {
+  margin-bottom: 16px;
+}
+
+.highlight {
+  font-weight: bold;
+  color: #f75590;
+}
+
+/* Info box */
+.infoBox {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.infoBox div {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  min-width: 150px;
+  transition: transform 0.3s ease;
+}
+
+.infoBox div:hover {
+  transform: translateY(-5px);
+}
+
+.infoBox h4 {
+  color: #f75590;
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+}
+
+.infoBox p {
+  margin: 0;
+  font-size: 0.95rem;
+}
